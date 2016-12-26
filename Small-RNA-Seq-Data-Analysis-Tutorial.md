@@ -42,4 +42,9 @@ The function of `mapper.pl` is to map (1) your small RNA-Seq data (in `fasta` or
 
 ## Example command  
 
-    ~/.local/bin/mirdeep2_0_0_8/src/mapper.pl 2-1S_Bioo_S7_L002_R1_001_all.fastq -e -h -j -m -p /scratch/datasets/genome_indexes/ucsc/canFam3/bowtie_index/canFam3.fa -s read_test.fa -t genome_test.arf
+    ~/.local/bin/mirdeep2_0_0_8/src/mapper.pl \
+    2-1S_Bioo_S7_L002_R1_001_all.fastq \
+    -e -h -j -m -p \
+    /scratch/datasets/genome_indexes/ucsc/canFam3/bowtie_index/canFam3.fa \
+    -s read_test.fa \
+    -t genome_test.arf
