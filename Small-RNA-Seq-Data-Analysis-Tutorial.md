@@ -23,6 +23,9 @@ An easy way to install the tool is to download [miRDeep2.0.0.8](https://www.mdc-
     cd ~/.local/bin
     wget https://www.mdc-berlin.de/45995549/en/research/research_teams/systems_biology_of_gene_regulatory_elements/projects/miRDeep/mirdeep2_0_0_8.zip  
     unzip mirdeep2_0_0_8.zip  
+    cd mirdeep2_0_0_8
+
+To install the file, run command `perl install.pl`.  Once install successfully, you will get a file named `install_successful` in the same folder.  
 
 Two main scripts in the `mirdeep2_0_0_8` folder that we are going to use are `mapper.pl` and `miRDeep2.pl`.   
 
@@ -36,3 +39,7 @@ The function of `mapper.pl` is to map (1) your small RNA-Seq data (in `fasta` or
 2. Pre-made bowtie index: available at `/scratch/datasets/genome_indexes/ucsc/` for TAMU supercomputer users.  
 
 ## Understand the commands for 
+
+## Example command  
+
+    ~/.local/bin/mirdeep2_0_0_8/src/mapper.pl 2-1S_Bioo_S7_L002_R1_001_all.fastq -e -h -j -m -p /scratch/datasets/genome_indexes/ucsc/canFam3/bowtie_index/canFam3.fa -s read_test.fa -t genome_test.arf
