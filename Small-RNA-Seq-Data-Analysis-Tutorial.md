@@ -40,6 +40,8 @@ The function of `mapper.pl` is to map (1) your small RNA-Seq data (in `fasta` or
 
 ## Understand the commands for 
 
+In `config.txt`, the condition has to be three alphabets long.   
+
 ## Example command  
 
     ~/.local/bin/mirdeep2_0_0_8/src/mapper.pl \
