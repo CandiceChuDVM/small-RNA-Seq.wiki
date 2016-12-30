@@ -121,3 +121,48 @@ In `config.txt`, the condition has to be three alphabets long.
     TACCCTGTAGAACCGAATTTGTG
     >WT3_6119248_x498511
     TACCCTGTAGATCCGAATTTGT
+
+# Use `miRDeep2.pl`    
+
+## Output  
+
+`mirdeep_mirdeep.3658561`:  
+
+    miRDeep2 started at 16:23:17
+    #Starting miRDeep2
+    #testing input files
+    #Quantitation of known miRNAs in data
+    #parsing genome mappings
+    #excising precursors
+    #preparing signature
+    #folding precursors
+    #computing randfold p-values
+    #running miRDeep core algorithm
+    #running permuted controls
+    #doing survey of accuracy
+    #producing graphic results
+
+    miRDeep runtime: 
+
+    started: 16:23:17
+    ended: 22:51:33
+    total:6h:28m:16s
+
+`mirdeep.log`: Detailed version of `mirdeep_mirdeep.3658561`  
+
+`mirna_results_29_12_2016_t_16_23_17` folder: contains `.fa` and `.bed` results of known and novel miRNAs.  
+`result_29_12_2016_t_16_23_17.bed`  
+`result_29_12_2016_t_16_23_17.html`  
+`result_29_12_2016_t_16_23_17.csv`  
+
+`error_29_12_2016_t_16_23_17.log`: appears to be binary file(?) Unable to read.  
+`mirdeep_runs` folder  
+
+`dir_prepare_signature1483051245` folder: contains precursor bowtie index.   
+
+`expression_29_12_2016_t_16_23_17.html`  
+`miRNAs_expressed_all_samples_29_12_2016_t_16_23_17.csv`  
+`expression_analyses` folder: contains `miRNA_expressed.csv`, `miRNA_not_expressed.csv`, and `expression_29_12_2016_t_16_23_17.html`  
+
+`pdfs_29_12_2016_t_16_23_17` folder    
+
